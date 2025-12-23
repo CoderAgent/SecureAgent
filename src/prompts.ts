@@ -8,7 +8,9 @@ import {
 import { GROQ_MODEL, type GroqChatModel } from "./llms/groq";
 
 const ModelsToTokenLimits: Record<GroqChatModel, number> = {
-  "mixtral-8x7b-32768": 32768,
+  "llama-3.3-70b-versatile": 32768,
+  "llama-3.1-70b-versatile": 32768, // Deprecated but keeping for type compatibility
+  "mixtral-8x7b-32768": 32768, // Deprecated but keeping for type compatibility
   "gemma-7b-it": 32768,
   "llama3-70b-8192": 8192,
   "llama3-8b-8192": 8192,
